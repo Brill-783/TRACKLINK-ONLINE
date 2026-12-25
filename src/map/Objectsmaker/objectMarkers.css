@@ -1,0 +1,274 @@
+.tl-gmap-marker-root {
+  position: relative;
+  width: 0;
+  height: 0;
+  overflow: visible;
+  pointer-events: none;
+  font-family: var(
+    --tl-font-sans,
+    Inter,
+    "Google Sans Text",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Arial,
+    sans-serif
+  );
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.tl-gmap-marker-root.active-selected {
+  z-index: 1000 !important;
+}
+
+.tl-gmap-marker-root.popup-open {
+  z-index: 2400 !important;
+}
+
+.tl-gmap-marker-root:hover {
+  z-index: 1300 !important;
+}
+
+.tl-gmap-marker-root .tl-vehicle-label-anchor {
+  transition: opacity 140ms ease, visibility 140ms ease;
+  will-change: opacity;
+}
+
+.tl-gmap-marker-root.labels-off .tl-vehicle-label-anchor,
+.tl-gmap-marker-root.popup-open .tl-vehicle-label-anchor {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+.tl-gmap-marker-root.popup-open .tl-arrow-rotation-container {
+  opacity: 1;
+  visibility: visible;
+}
+
+.tl-marker-interactive-container {
+  --marker-status-color: #00bfda;
+  --marker-hit: clamp(46px, 3.2vw, 56px);
+  --marker-reach: clamp(11px, 0.9vw, 15px);
+  --arrow-size: clamp(32px, 2.5vw, 42px);
+  position: absolute;
+  left: calc(var(--marker-hit) / -2);
+  top: calc(var(--marker-hit) / -2);
+  width: var(--marker-hit);
+  height: var(--marker-hit);
+  overflow: visible;
+  cursor: pointer;
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  user-select: none;
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+.tl-arrow-rotation-container {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--arrow-size);
+  height: var(--arrow-size);
+  margin: calc(var(--arrow-size) / -2) 0 0 calc(var(--arrow-size) / -2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-origin: 50% 50%;
+  will-change: transform;
+  pointer-events: none;
+  backface-visibility: hidden;
+}
+
+.tl-vehicle-arrow-svg {
+  display: block;
+  width: var(--arrow-size);
+  height: var(--arrow-size);
+  overflow: visible;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 2px rgba(15, 23, 42, 0.32));
+}
+
+.tl-vehicle-label-anchor {
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--marker-hit) / 2 + var(--marker-reach) + 20px);
+  width: 0;
+  display: flex;
+  justify-content: center;
+  transform: translateX(-50%);
+  pointer-events: none;
+  z-index: 5;
+  will-change: opacity;
+}
+
+.tl-gmap-marker-root.active-selected .tl-vehicle-label-anchor {
+  z-index: 1200;
+}
+
+.tl-vehicle-unified-label {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  gap: 7px;
+  width: max-content;
+  max-width: min(360px, calc(100vw - 32px));
+  min-height: 30px;
+  padding: 6px 11px;
+  box-sizing: border-box;
+  border: 0;
+  border-radius: 9px;
+  background: var(--tl-map-label-bg, #ffffff);
+  color: var(--tl-map-label-text, #273444);
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: 0.05px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  user-select: none;
+  pointer-events: auto;
+  box-shadow: 0 2px 7px rgba(15, 23, 42, 0.19);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+.tl-vehicle-unified-label::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: calc(100% - 1px);
+  width: 11px;
+  height: 6px;
+  transform: translateX(-50%);
+  background: var(--tl-map-label-bg, #ffffff);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  pointer-events: none;
+}
+
+.tl-vehicle-status-dot {
+  display: inline-block;
+  flex: 0 0 auto;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--marker-status-color, #00bfda);
+  box-shadow: 0 0 0 2px #ffffff;
+}
+
+.tl-vehicle-name {
+  min-width: 0;
+  flex: 0 1 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tl-vehicle-speed {
+  flex: 0 0 auto;
+  color: #526174;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (min-width: 600px) and (max-width: 1024px) {
+  .tl-marker-interactive-container {
+    --marker-hit: 48px;
+    --marker-reach: 12px;
+    --arrow-size: 35px;
+  }
+  .tl-vehicle-label-anchor {
+    bottom: calc(var(--marker-hit) / 2 + var(--marker-reach) + 13px);
+  }
+  .tl-vehicle-unified-label {
+    max-width: min(320px, calc(100vw - 40px));
+    padding: 5px 10px;
+    gap: 6px;
+    font-size: 12.5px;
+  }
+}
+
+@media (max-width: 599.95px) {
+  .tl-marker-interactive-container {
+    --marker-hit: 46px;
+    --marker-reach: 10px;
+    --arrow-size: 33px;
+  }
+  .tl-vehicle-label-anchor {
+    bottom: calc(var(--marker-hit) / 2 + var(--marker-reach) + 20px);
+  }
+  .tl-vehicle-unified-label {
+    max-width: min(78vw, 290px);
+    min-height: 28px;
+    padding: 5px 9px;
+    gap: 6px;
+    border-radius: 8px;
+    font-size: 12px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.18);
+  }
+  .tl-vehicle-status-dot {
+    width: 8px;
+    height: 8px;
+  }
+  .tl-vehicle-speed {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 360px) {
+  .tl-marker-interactive-container {
+    --marker-hit: 44px;
+    --marker-reach: 9px;
+    --arrow-size: 31px;
+  }
+  .tl-vehicle-label-anchor {
+    bottom: calc(var(--marker-hit) / 2 + var(--marker-reach) + 11px);
+  }
+  .tl-vehicle-unified-label {
+    max-width: calc(100vw - 28px);
+    padding: 4px 8px;
+    gap: 5px;
+    font-size: 11.5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-gmap-marker-root .tl-vehicle-label-anchor {
+    transition: none;
+  }
+}
+.tl-gmap-marker-root,.tl-marker-rotor,.tl-arrow-rotation-container{transition:none!important}
+
+.tl-gmap-marker-root.clustered {
+  display: none;
+}
+
+.tl-cluster {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  transform: translate(-50%, -50%);
+  animation: tl-cluster-in 200ms ease-out;
+  font-family: var(--tl-font-sans, Inter, Arial, sans-serif);
+}
+
+@keyframes tl-cluster-in {
+  from { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-cluster { animation: none; }
+}

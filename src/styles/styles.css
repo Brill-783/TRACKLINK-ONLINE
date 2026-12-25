@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  color-scheme: light;
+  --tl-font-sans: Inter, Arial, sans-serif;
+  --tl-lh-title: 1.25;
+  --tl-fs-meta: 0.75rem;
+  --tl-fs-value: 0.875rem;
+  --tl-fs-input: 0.875rem;
+  --tl-fs-form-label: 0.8125rem;
+  --tl-fs-menu: 0.875rem;
+  --tl-fs-group: 1rem;
+  --tl-fs-dialog-title: 1.125rem;
+  --tl-fs-alert: 0.8125rem;
+  --tl-fs-pagination: 0.8125rem;
+  --tl-fs-card-title: 1.125rem;
+  --tl-fs-panel-title: 1.5rem;
+  --theme-primary: #20aab2;
+  --theme-primary-50: #e6f7f7;
+  --theme-primary-100: #bfe8ea;
+  --theme-primary-200: #8fd7db;
+  --theme-primary-300: #4dbdc4;
+  --theme-primary-400: #3bb5bc;
+  --theme-primary-500: #28b0b7;
+  --theme-primary-600: #20aab2;
+  --theme-primary-700: #1c9ba3;
+  --theme-primary-800: #178e97;
+  --theme-primary-900: #147d85;
+  --theme-success: #00ad5c;
+  --theme-warning: #fbbc55;
+  --theme-danger: #df1b41;
+  --theme-informative: #0570de;
+  --theme-placeholder: #c5cad3;
+  --theme-neutral-50: #f8fafd;
+  --theme-neutral-100: #f3f5f7;
+  --theme-neutral-200: #eff2f7;
+  --theme-neutral-300: #dde3e8;
+  --theme-neutral-400: #c5cad3;
+  --theme-neutral-500: #aab3c0;
+  --theme-neutral-600: #8491a3;
+  --theme-neutral-700: #6b7485;
+  --theme-neutral-800: #4c4e61;
+  --theme-neutral-900: #30313d;
+  --theme-border: #dde3e8;
+  --theme-text: #30313d;
+  --theme-link: #005cca;
+  --theme-base: #ffffff;
+  --tl-page-bg: #f7f9fc;
+  --tl-surface: #ffffff;
+  --tl-text: #30313d;
+  --tl-muted: #6b7485;
+  --tl-border: #dde3e8;
+  --tl-focus-ring: 0 0 0 3px rgba(32, 170, 178, 0.18);
+  --tl-map-controls-w: 0px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior-y: auto;
+  scrollbar-width: none;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  touch-action: manipulation;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  overflow-y: visible;
+  overscroll-behavior-y: auto;
+  background: var(--tl-page-bg);
+  color: #202b38;
+  font-family: var(--tl-font-sans);
+  font-size: 14px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  min-height: 100dvh;
+  margin: 0;
+  padding: 0;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+#root::-webkit-scrollbar {
+  display: none;
+}
+
+button,
+input,
+textarea,
+select,
+table,
+th,
+td,
+.MuiTypography-root,
+.MuiButton-root,
+.MuiChip-root,
+.MuiMenuItem-root,
+.MuiInputBase-root,
+.MuiOutlinedInput-root,
+.MuiSelect-select,
+.MuiTableCell-root {
+  font-family: var(--tl-font-sans);
+}
+
+button,
+[role='button'] {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--theme-primary);
+  outline-offset: 2px;
+}
+
+input,
+textarea,
+select {
+  max-width: 100%;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+.MuiPaper-root,
+.MuiPopover-paper,
+.MuiMenu-paper,
+.MuiDialog-paper,
+.MuiDrawer-paper {
+  background-image: none;
+}
+
+.MuiOutlinedInput-root {
+  border-radius: 8px;
+}
+
+.MuiOutlinedInput-notchedOutline {
+  border-color: var(--tl-border);
+}
+
+.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #aab8c5;
+}
+
+.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: var(--theme-primary);
+  border-width: 1px;
+  box-shadow: var(--tl-focus-ring);
+}
+
+.MuiButton-root,
+.MuiIconButton-root {
+  text-transform: none;
+}
+
+.MuiButton-root {
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.MuiTooltip-tooltip {
+  font-family: var(--tl-font-sans);
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+#main-page-renderer {
+  min-width: 0;
+  min-height: 0;
+}
+
+@media (max-width: 899.95px) {
+  input,
+  textarea,
+  select,
+  .MuiInputBase-input,
+  .MuiOutlinedInput-input,
+  .MuiSelect-select {
+    font-size: 16px !important;
+  }
+}
+
+@media (max-width: 599.95px) {
+  body {
+    font-size: 13px;
+  }
+
+  .MuiDialog-paper {
+    max-width: calc(100% - 24px);
+    margin: 12px;
+  }
+
+  .MuiTableContainer-root {
+    max-width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

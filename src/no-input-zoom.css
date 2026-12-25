@@ -1,0 +1,17 @@
+html,
+body {
+  touch-action: manipulation;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (max-width: 899.95px) {
+  input,
+  textarea,
+  select,
+  .MuiInputBase-input,
+  .MuiOutlinedInput-input,
+  .MuiSelect-select {
+    font-size: 16px !important;
+  }
+}
