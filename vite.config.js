@@ -7,8 +7,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { exec } from 'node:child_process';
 
-const DEFAULT_BACKEND_URL = 'http://89.167.117.37:8082';
-const DEFAULT_BACKEND_WS_URL = 'ws://89.167.117.37:8082';
+const DEFAULT_BACKEND_URL = 'https://portal.tracclink.online';
+const DEFAULT_BACKEND_WS_URL = 'wss://portal.tracclink.online';
 
 function parseXmlEntries(xmlText) {
   const entries = new Map();
@@ -401,7 +401,7 @@ export default defineConfig(({ mode }) => {
       hmr: {
         overlay: true,
       },
-      allowedHosts: ['localhost', '127.0.0.1', ...extraHosts],
+      allowedHosts: true,
       proxy: {
         '/api/mail/send': {
           ...proxyCommon,
@@ -428,7 +428,7 @@ export default defineConfig(({ mode }) => {
       host: '0.0.0.0',
       port: 3000,
       strictPort: true,
-      allowedHosts: ['localhost', '127.0.0.1', ...extraHosts],
+      allowedHosts: true,
       proxy: {
         '/api/mail/send': {
           ...proxyCommon,
