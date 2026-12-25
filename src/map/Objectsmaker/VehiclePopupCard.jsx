@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { useSelector } from 'react-redux';
 import { getLastPacketMs } from '../../pages/objects/deviceStatus';
-import { useStopInfo } from '../../pages/objects/liveUnits';
+import { useStopInfo } from '../../pages/objects/LiveUnits';
 import { getDeviceName } from '../../pages/objects/deviceName';
 import { useUnitAddress } from '../address/useUnitAddress';
 import './vehiclePopup.css';

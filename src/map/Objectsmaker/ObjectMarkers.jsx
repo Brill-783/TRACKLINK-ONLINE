@@ -11,7 +11,7 @@ import { useMap } from '../MapView';
 import { devicesActions } from '../../store';
 import { DEFAULT_MARKER_KEY } from '../../pages/objects/markerIcons';
 import { getDeviceName } from '../../pages/objects/deviceName';
-import { getNowMs } from '../../pages/objects/liveUnits';
+import { getNowMs } from '../../pages/objects/LiveUnits';
 import {
   DEFAULT_PACKET_INTERVAL_MS,
   INITIAL_FIT_MAX_ZOOM,

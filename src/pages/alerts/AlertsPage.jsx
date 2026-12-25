@@ -32,7 +32,7 @@ import WorkspacePanelHeader from '../../layout/WorkspacePanelHeader';
 import { Toast, useToast, useConfirm } from '../../forms';
 import AlertFormDialog from './AlertFormDialog';
 import { deleteAlert, loadAlertLog, loadAlerts, saveAlert } from './alertsApi';
-import { savedAlertTitle } from './alertTitles';
+import { savedAlertTitle } from './AlertTitles';
 import { ALERT_TRIGGER_EVENT, clearAlertLog, getAlertLog, removeAlertLog } from './alertTrigger';
 import { checkEmailRecipients } from './alertEmail';
 import { refreshAlertCache, seedAlertCache } from './alertEvents';

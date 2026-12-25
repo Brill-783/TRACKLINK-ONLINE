@@ -8,7 +8,7 @@ import {
   normalizeDeviceId,
 } from './mapPositionUtils';
 
-import { useLivePositions } from '../../pages/objects/liveUnits';
+import { useLivePositions } from '../../pages/objects/LiveUnits';
 import { getDeviceName } from '../../pages/objects/deviceName';
 
 const EMPTY_LIST = [];

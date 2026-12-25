@@ -12,7 +12,7 @@ import {
   getSelectSx,
   modalDialogSx,
   showAlertModal,
-} from './objectsShared';
+} from './ObjectsShared';
 
 const CommandDialog = ({ open, device, primary, primaryDark, onClose, initialData = '' }) => {
   const [commandType, setCommandType] = useState('custom');

@@ -1,4 +1,4 @@
-import { BORDER, TEXT_SECONDARY } from './objectsShared';
+import { BORDER, TEXT_SECONDARY } from './ObjectsShared';
 
 export const formDialogSx = {
   '& .MuiBackdrop-root': { backgroundColor: 'rgba(148, 163, 184, 0.45)', backdropFilter: 'blur(4px)' },

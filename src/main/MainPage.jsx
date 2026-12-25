@@ -28,15 +28,15 @@ import { ServerPage } from '../pages/server';
 import { LogsPage } from '../pages/logs';
 import { CommandsPage } from '../pages/commands';
 import { NotificationsPage } from '../pages/notification';
-import { AlertsPage } from '../pages/alerts';
+import { AlertsPage } from '../pages/alerts/Index';
 import { MaintenancesPage } from '../pages/maintenance';
-import { DriversPage } from '../pages/drivers';
-import { GroupsPage } from '../pages/groups';
+import { DriversPage } from '../pages/drivers/Index';
+import { GroupsPage } from '../pages/groups/Index';
 import GeofencesPage from '../pages/geofence/GeofencesPage';
 const GeofenceMapLayer = lazy(() => import('../pages/geofence/GeofenceMapLayer'));
-import { MediaPage } from '../pages/media';
+import { MediaPage } from '../pages/media/Index';
 import ReportsPage from '../pages/reports/ReportsPage';
-import { HistoryPage } from '../pages/history';
+import { HistoryPage } from '../pages/history/Index';
 import { Client } from '../clients';
 
 

@@ -4,7 +4,7 @@ import FiberManualRecordIcon from '@mui/icons-material/FiberManualRecord';
 import NavigationIcon from '@mui/icons-material/Navigation';
 import RemoveIcon from '@mui/icons-material/Remove';
 import WarningAmberIcon from '@mui/icons-material/WarningAmber';
-import { PRIMARY } from './objectsShared';
+import { PRIMARY } from './ObjectsShared';
 
 const ICON_SX = { fontSize: 12 };
 

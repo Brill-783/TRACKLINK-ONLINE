@@ -6,7 +6,7 @@ import useLatestPositions from './Objectsmaker/useLatestPositions';
 import MapToolbars from './maptoolbars';
 import EventMapPopup from './EventMapPopup';
 import { evaluateLiveStatus } from '../pages/objects/deviceStatus';
-import { useNow } from '../pages/objects/liveUnits';
+import { useNow } from '../pages/objects/LiveUnits';
 
 const EMPTY_POSITIONS = [];
 

@@ -4,7 +4,7 @@ import MoreVertIcon from '@mui/icons-material/MoreVert';
 import NavigationIcon from '@mui/icons-material/Navigation';
 import { evaluateLiveStatus } from './deviceStatus';
 import { getDeviceName } from './deviceName';
-import { BORDER_SUBTLE, PRIMARY, SELECTED_BG, SURFACE, TEXT, TEXT_SECONDARY } from './objectsShared';
+import { BORDER_SUBTLE, PRIMARY, SELECTED_BG, SURFACE, TEXT, TEXT_SECONDARY } from './ObjectsShared';
 
 const ALERT_TEXT_COLOR = '#EF4444';
 const AMBER_TEXT_COLOR = '#E69608';

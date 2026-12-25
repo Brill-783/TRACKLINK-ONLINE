@@ -50,7 +50,7 @@ import {
   getDeviceCheckboxSx,
   normalizePhoneDigits,
   scrollableSx,
-} from './objectsShared';
+} from './ObjectsShared';
 
 const EMPTY_DEVICE_FORM = {
   id: null,

@@ -54,7 +54,7 @@ import {
   ingestDeviceEvents,
   useLivePositions,
   useStopInfo,
-} from '../pages/objects/liveTime';
+} from '../pages/objects/LiveTime';
 import { IMPERSONATED_USER_KEY } from '../clients/clientUtils';
 
 // Kept so anything that imports it from this file keeps working.

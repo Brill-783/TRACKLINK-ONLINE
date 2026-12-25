@@ -2,5 +2,5 @@ export { default as ObjectsPage, ObjectsPage as ObjectsPageNamed } from './Objec
 export { default } from './ObjectsPage';
 export { default as ObjectsList } from './ObjectsList';
 export { default as DeviceRow } from './DeviceRow';
-export { groupObjects, sortObjectsParkedFirst, compareObjectsParkedFirst } from './objectsSort';
+export { groupObjects, sortObjectsParkedFirst, compareObjectsParkedFirst } from './ObjectsSort';
 export { evaluateLiveStatus, evaluateDeviceStatus, getDisplayTimeMs } from './deviceStatus';

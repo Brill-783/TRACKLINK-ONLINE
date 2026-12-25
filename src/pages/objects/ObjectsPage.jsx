@@ -16,7 +16,7 @@ import { Toast, useToast, useConfirm } from '../../forms';
 import CommandDialog from './CommandDialog';
 import { getEffectiveGroupId } from './groupMembership';
 import { evaluateLiveStatus } from './deviceStatus';
-import { PRIMARY, PRIMARY_DARK, TEXT_SECONDARY, scrollableSx } from './objectsShared';
+import { PRIMARY, PRIMARY_DARK, TEXT_SECONDARY, scrollableSx } from './ObjectsShared';
 
 const THEME = 'var(--tl-btn-accent, var(--tl-accent, #20aab2))';
 const UNGROUPED = 'UNGROUPED';

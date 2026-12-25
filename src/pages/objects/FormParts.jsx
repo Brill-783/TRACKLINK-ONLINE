@@ -2,7 +2,7 @@ import React from 'react';
 import { Box, Button, CircularProgress, IconButton, InputBase, Typography } from '@mui/material';
 import CloseIcon from '@mui/icons-material/Close';
 import SearchIcon from '@mui/icons-material/Search';
-import { BORDER, TEXT, TEXT_SECONDARY, deviceLabelSx, scrollableSx } from './objectsShared';
+import { BORDER, TEXT, TEXT_SECONDARY, deviceLabelSx, scrollableSx } from './ObjectsShared';
 
 const buttonSx = {
   textTransform: 'none',

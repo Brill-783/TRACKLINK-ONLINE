@@ -4,7 +4,7 @@ import {
   deleteAlertLog as deleteAlertLogBackend,
   clearAlertLog as clearAlertLogBackend,
 } from './alertsApi';
-import { savedAlertTitle } from './alertTitles';
+import { savedAlertTitle } from './AlertTitles';
 
 export const ALERT_TRIGGER_EVENT = 'tracklink:alert-triggered';
 export const ALERT_EMAIL_FAILED_EVENT = 'tracklink:alert-email-failed';

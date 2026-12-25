@@ -1,6 +1,6 @@
 import { BRAND } from '../../brand';
 import { STATUS_COLOR, evaluateLiveStatus, isDeviceExpired } from '../../pages/objects/deviceStatus';
-import { getNowMs } from '../../pages/objects/liveUnits';
+import { getNowMs } from '../../pages/objects/LiveUnits';
 
 // Re-exported so existing imports keep working.
 export { isDeviceExpired };
